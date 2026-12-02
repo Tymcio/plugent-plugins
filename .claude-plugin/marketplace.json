@@ -1,6 +1,6 @@
 {
   "name": "plugent",
-  "description": "Plugent — MCP integrations for AI agents (Google Analytics 4, Google Search Console).",
+  "description": "Plugent — MCP integrations for AI agents (Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress).",
   "owner": {
     "name": "Plugent",
     "url": "https://app.plugent.eu"
@@ -9,10 +9,19 @@
     {
       "name": "plugent",
       "source": "./",
-      "description": "Read-only Google Analytics 4 and Google Search Console data for Claude Code via the Plugent MCP server.",
-      "version": "0.1.0",
+      "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress for Claude Code via the Plugent MCP server.",
+      "version": "0.2.0",
       "category": "data",
-      "tags": ["analytics", "seo", "google-analytics", "search-console"]
+      "tags": [
+        "analytics",
+        "seo",
+        "google-analytics",
+        "search-console",
+        "google-ads",
+        "merchant-center",
+        "woocommerce",
+        "wordpress"
+      ]
     }
   ]
 }

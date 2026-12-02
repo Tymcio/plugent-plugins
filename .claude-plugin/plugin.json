@@ -1,8 +1,8 @@
 {
   "name": "plugent",
   "displayName": "Plugent",
-  "version": "0.1.0",
-  "description": "Read-only access to your Google Analytics 4 and Google Search Console data through the Plugent MCP server (OAuth sign-in).",
+  "version": "0.2.0",
+  "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
   "author": {
     "name": "Plugent",
     "url": "https://app.plugent.eu"
@@ -11,7 +11,18 @@
   "privacyPolicyUrl": "https://plugent.eu/en/privacy",
   "icon": ".claude-plugin/icon.png",
   "license": "UNLICENSED",
-  "keywords": ["mcp", "google-analytics", "ga4", "search-console", "seo", "analytics"],
+  "keywords": [
+    "mcp",
+    "google-analytics",
+    "ga4",
+    "search-console",
+    "google-ads",
+    "merchant-center",
+    "woocommerce",
+    "wordpress",
+    "seo",
+    "analytics"
+  ],
   "mcpServers": {
     "plugent": {
       "type": "http",
