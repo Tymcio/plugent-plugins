@@ -7,9 +7,38 @@ https://opencode.ai/docs/mcp-servers/ (serwery pod `mcp.servers`).
 
 ## PL
 
-> **Beta:** po zalogowaniu do Plugent dostęp do Google wymaga zaakceptowania prośby o dostęp — wyślesz ją w aplikacji (https://app.plugent.eu).
+### Jedną komendą
 
-### Wariant A — token osobisty
+```bash
+opencode mcp add plugent --global --url https://app.plugent.eu/mcp
+```
+
+Potem w OpenCode wpisz `/mcps`, wybierz Plugent i zaloguj się. Nie działa (np. starsza wersja)? Zrób to ręcznie:
+
+### Wariant A — logowanie OAuth
+
+OpenCode domyślnie używa OAuth dla zdalnych serwerów MCP — konfiguracja bez `oauth: false` i `headers`:
+
+```json
+{
+  "mcp": {
+    "servers": {
+      "plugent": {
+        "type": "remote",
+        "url": "https://app.plugent.eu/mcp"
+      }
+    }
+  }
+}
+```
+
+Jeśli logowanie nie otworzy się samo, uruchom:
+
+```bash
+opencode mcp auth plugent
+```
+
+### Wariant B — token osobisty
 
 1. W dashboardzie Plugent → „Agenci” → „Tokeny osobiste” utwórz token (`plg_pat_…`).
 2. Zapisz token w zmiennej środowiskowej `PLUGENT_TOKEN`.
@@ -34,43 +63,22 @@ https://opencode.ai/docs/mcp-servers/ (serwery pod `mcp.servers`).
 
 Starsze wersje OpenCode: bez klucza `servers` (serwer `plugent` bezpośrednio pod `mcp`).
 
-### Wariant B — logowanie OAuth
-
-OpenCode domyślnie używa OAuth dla zdalnych serwerów MCP — pomiń `oauth: false` i `headers`:
-
-```json
-{
-  "mcp": {
-    "servers": {
-      "plugent": {
-        "type": "remote",
-        "url": "https://app.plugent.eu/mcp"
-      }
-    }
-  }
-}
-```
-
-Jeśli logowanie nie otworzy się samo, uruchom:
-
-```bash
-opencode mcp auth plugent
-```
-
 Na start zapytaj: „jakie konta mam podłączone w Plugent?”.
 
 ## EN
 
-> **Beta:** after signing in to Plugent, Google access requires an approved access request — you send it in the app (https://app.plugent.eu).
+### One command
 
-### Option A — personal token
+Run the command above, then type `/mcps` in OpenCode, select Plugent and sign in. Not working (e.g. an older version)? Set it up by hand:
+
+### Option A — OAuth sign-in
+
+OpenCode uses OAuth for remote MCP servers by default: use the Option A JSON above (no `oauth: false`, no `headers`). If the sign-in does not open by itself, run `opencode mcp auth plugent`.
+
+### Option B — personal token
 
 1. In the Plugent dashboard → „Agenci” → „Tokeny osobiste”, create a token (`plg_pat_…`).
 2. Store it in the `PLUGENT_TOKEN` environment variable.
-3. Add the Option A JSON above to your OpenCode config (`opencode.json`). Older OpenCode versions: drop the `servers` key (put `plugent` directly under `mcp`).
-
-### Option B — OAuth sign-in
-
-OpenCode uses OAuth for remote MCP servers by default: use the Option B JSON above (no `oauth: false`, no `headers`). If the sign-in does not open by itself, run `opencode mcp auth plugent`.
+3. Add the Option B JSON above to your OpenCode config (`opencode.json`). Older OpenCode versions: drop the `servers` key (put `plugent` directly under `mcp`).
 
 To start, ask: “which accounts do I have connected in Plugent?”.

@@ -10,7 +10,7 @@
       "name": "plugent",
       "source": "./",
       "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress for Claude Code via the Plugent MCP server.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "data",
       "tags": [
         "analytics",

@@ -10,9 +10,6 @@ This plugin adds the remote Plugent MCP server
 Claude how to use it: check connections first, show reconnect links, list accounts
 before querying, and wait for your approval before a risky change.
 
-> **Beta:** after signing in to Plugent, Google access requires an approved access
-> request — you send it in the app (https://app.plugent.eu).
-
 ## Install
 
 ```bash
@@ -44,9 +41,6 @@ korzystać. Analytics, Search Console i Merchant Center są tylko do odczytu. Zm
 Ads, WooCommerce i WordPress są wyłączone, dopóki ich nie włączysz w aplikacji Plugent, a
 ryzykowne domyślnie wymagają Twojej zgody. Instalacja: dwie
 komendy powyżej, potem `/mcp` → `plugent` → logowanie kontem Plugent.
-
-> **Beta:** po zalogowaniu do Plugent dostęp do Google wymaga zaakceptowania prośby o
-> dostęp — wyślesz ją w aplikacji (https://app.plugent.eu).
 
 ## Privacy
 

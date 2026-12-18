@@ -4,9 +4,7 @@ Adres serwera MCP / MCP server URL: `https://app.plugent.eu/mcp`
 
 ## PL
 
-> **Niezweryfikowane:** nie testowaliśmy jeszcze OpenBota. Plugent powinien działać z każdym klientem obsługującym zdalne serwery MCP (HTTP): wystarczy adres URL i nagłówek `Authorization`. Problem? Napisz na kontakt@plugent.eu.
-
-> **Beta:** po zalogowaniu do Plugent dostęp do Google wymaga zaakceptowania prośby o dostęp — wyślesz ją w aplikacji (https://app.plugent.eu).
+> **Niezweryfikowane:** nie testowaliśmy jeszcze OpenBota. Plugent powinien działać z każdym klientem obsługującym zdalne serwery MCP (HTTP): wystarczy adres URL i nagłówek `Authorization`. Problem? Napisz na hello@plugent.eu.
 
 1. W dashboardzie Plugent → „Agenci” → „Tokeny osobiste” utwórz token (`plg_pat_…`).
 2. Dodaj zdalny serwer MCP (HTTP): nazwa `plugent`, adres `https://app.plugent.eu/mcp`, nagłówek `Authorization: Bearer <TOKEN>`.
@@ -18,9 +16,7 @@ Na start zapytaj: „jakie konta mam podłączone w Plugent?”.
 
 ## EN
 
-> **Unverified:** we have not tested OpenBot yet. Plugent should work with any client that supports remote MCP servers (HTTP): all it needs is the URL and an `Authorization` header. Problems? Email kontakt@plugent.eu.
-
-> **Beta:** after signing in to Plugent, Google access requires an approved access request — you send it in the app (https://app.plugent.eu).
+> **Unverified:** we have not tested OpenBot yet. Plugent should work with any client that supports remote MCP servers (HTTP): all it needs is the URL and an `Authorization` header. Problems? Email hello@plugent.eu.
 
 1. In the Plugent dashboard → „Agenci” → „Tokeny osobiste”, create a token (`plg_pat_…`).
 2. Add a remote MCP server (HTTP): name `plugent`, URL `https://app.plugent.eu/mcp`, header `Authorization: Bearer <TOKEN>`.

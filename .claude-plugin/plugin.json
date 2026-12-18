@@ -1,7 +1,7 @@
 {
   "name": "plugent",
   "displayName": "Plugent",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
   "author": {
     "name": "Plugent",
