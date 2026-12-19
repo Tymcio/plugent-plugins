@@ -1,0 +1,46 @@
+name: "Poproś o konektor / Request a connector"
+description: "Brakuje usługi albo funkcji w usłudze, która już jest. / A service is missing, or one we have lacks a feature."
+title: "[Konektor] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **To zgłoszenie zobaczy każdy.** Nie wklejaj kluczy, haseł ani danych klientów.
+
+        **Anyone can read this request.** Don't paste keys, passwords or customer data.
+  - type: input
+    id: service
+    attributes:
+      label: "Jaka usługa? / Which service?"
+      description: "Nazwa i adres strony. / Name and website."
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: "Co ma w niej robić Twój agent? / What should your agent do there?"
+      placeholder: "Np. codziennie sprawdzić nowe zamówienia. / E.g. check new orders every day."
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: "Odczyt czy zmiany? / Read or change?"
+      options:
+        - "Wystarczy odczyt / Reading is enough"
+        - "Potrzebuję też zmian / I need changes too"
+        - "Nie wiem / Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: "Jak robisz to dzisiaj? / How do you do it today?"
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: "Przed wysłaniem / Before you send"
+      options:
+        - label: "W zgłoszeniu nie ma kluczy, haseł ani danych klientów. / There are no keys, passwords or customer data in this request."
+          required: true
