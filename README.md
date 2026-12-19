@@ -1,9 +1,14 @@
 # Plugent for Claude Code
 
-Plugent connects Claude Code to your Google Analytics 4, Google Search Console, Google Ads,
-Google Merchant Center, WooCommerce and WordPress accounts. Analytics, Search Console and
-Merchant Center are read-only. Changes in Google Ads, WooCommerce and WordPress are off until
-you enable them in the Plugent app, and risky ones need your approval by default.
+Plugent connects Claude Code to the accounts your business runs on:
+
+- **Analytics and ads:** Google Analytics 4, Google Search Console, Google Ads, Google Merchant Center, LinkedIn
+- **Shops and sales:** WooCommerce, WordPress, Allegro, Shopify
+- **Operations and finance:** BaseLinker, Apilo, KSeF (Polish e-invoices)
+- **Work and IT:** GitHub, Notion, Microsoft 365, Google Calendar, Resend, AgentiSend, Home Assistant
+
+Reading works once you connect an account. Every change (a price, a budget, a post, an e-mail) is off
+until you enable it in the Plugent app, and risky ones need your approval by default.
 
 This plugin adds the remote Plugent MCP server
 (`https://app.plugent.eu/mcp`, HTTP transport, OAuth sign-in) and a skill that teaches
@@ -35,12 +40,18 @@ claude mcp add --transport http plugent https://app.plugent.eu/mcp --header "Aut
 
 ## PL
 
-Plugin dodaje do Claude Code serwer MCP Plugent (Google Analytics 4, Search Console, Google
-Ads, Merchant Center, WooCommerce i WordPress) oraz umiejętność, która uczy agenta z niego
-korzystać. Analytics, Search Console i Merchant Center są tylko do odczytu. Zmiany w Google
-Ads, WooCommerce i WordPress są wyłączone, dopóki ich nie włączysz w aplikacji Plugent, a
-ryzykowne domyślnie wymagają Twojej zgody. Instalacja: dwie
-komendy powyżej, potem `/mcp` → `plugent` → logowanie kontem Plugent.
+Plugin dodaje do Claude Code serwer MCP Plugent i umiejętność, która uczy agenta z niego korzystać.
+Dostępne usługi:
+
+- **Analityka i reklamy:** Google Analytics 4, Search Console, Google Ads, Merchant Center, LinkedIn
+- **Sklepy i sprzedaż:** WooCommerce, WordPress, Allegro, Shopify
+- **Operacje i finanse:** BaseLinker, Apilo, KSeF
+- **Praca i IT:** GitHub, Notion, Microsoft 365, Kalendarz Google, Resend, AgentiSend, Home Assistant
+
+Odczyt działa od razu po podłączeniu konta. Każda zmiana (cena, budżet, post, e-mail) jest wyłączona,
+dopóki jej nie włączysz w aplikacji Plugent, a ryzykowne domyślnie wymagają Twojej zgody.
+
+Instalacja: dwie komendy powyżej, potem `/mcp` → `plugent` → logowanie kontem Plugent.
 
 ## Privacy
 
