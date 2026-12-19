@@ -1,8 +1,8 @@
 {
   "name": "plugent",
   "displayName": "Plugent",
-  "version": "0.2.1",
-  "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, WooCommerce and WordPress through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
+  "version": "0.3.0",
+  "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, LinkedIn, WooCommerce, WordPress, Allegro, Shopify, BaseLinker, Apilo, KSeF, GitHub, Notion, Microsoft 365, Google Calendar, Resend, AgentiSend and Home Assistant through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
   "author": {
     "name": "Plugent",
     "url": "https://app.plugent.eu"
@@ -13,15 +13,26 @@
   "license": "MIT",
   "keywords": [
     "mcp",
+    "analytics",
+    "seo",
     "google-analytics",
-    "ga4",
     "search-console",
     "google-ads",
     "merchant-center",
+    "linkedin",
     "woocommerce",
     "wordpress",
-    "seo",
-    "analytics"
+    "allegro",
+    "shopify",
+    "baselinker",
+    "apilo",
+    "ksef",
+    "github",
+    "notion",
+    "microsoft-365",
+    "google-calendar",
+    "resend",
+    "home-assistant"
   ],
   "mcpServers": {
     "plugent": {

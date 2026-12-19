@@ -4,24 +4,24 @@ Adres serwera MCP / MCP server URL: `https://app.plugent.eu/mcp`
 
 ## PL
 
-> **Niezweryfikowane:** nie testowaliśmy jeszcze OpenBota. Plugent powinien działać z każdym klientem obsługującym zdalne serwery MCP (HTTP): wystarczy adres URL i nagłówek `Authorization`. Problem? Napisz na hello@plugent.eu.
+Sprawdzone w OpenBocie 2026-12-15 z logowaniem kontem Plugent. Problem? Napisz na hello@plugent.eu.
 
-1. W dashboardzie Plugent → „Agenci” → „Tokeny osobiste” utwórz token (`plg_pat_…`).
-2. Dodaj zdalny serwer MCP (HTTP): nazwa `plugent`, adres `https://app.plugent.eu/mcp`, nagłówek `Authorization: Bearer <TOKEN>`.
-3. W miejsce `<TOKEN>` wklej swój token. Zacznij nową rozmowę, aby agent zobaczył narzędzia Plugent.
+1. Dodaj zdalny serwer MCP (HTTP): nazwa `plugent`, adres `https://app.plugent.eu/mcp`.
+2. Zaloguj się kontem Plugent.
+3. Zacznij nową rozmowę, aby agent zobaczył narzędzia Plugent.
 
-Jeśli klient obsługuje logowanie OAuth dla zdalnych serwerów MCP, możesz podać sam adres (bez nagłówka) i zalogować się kontem Plugent.
+Wolisz token? Utwórz go w panelu Plugent → „Agenci” → „Tokeny osobiste” (`plg_pat_…`) i dodaj do serwera nagłówek `Authorization: Bearer <TOKEN>`.
 
 Na start zapytaj: „jakie konta mam podłączone w Plugent?”.
 
 ## EN
 
-> **Unverified:** we have not tested OpenBot yet. Plugent should work with any client that supports remote MCP servers (HTTP): all it needs is the URL and an `Authorization` header. Problems? Email hello@plugent.eu.
+Checked in OpenBot on 2026-12-15 with Plugent account sign-in. Problems? Email hello@plugent.eu.
 
-1. In the Plugent dashboard → „Agenci” → „Tokeny osobiste”, create a token (`plg_pat_…`).
-2. Add a remote MCP server (HTTP): name `plugent`, URL `https://app.plugent.eu/mcp`, header `Authorization: Bearer <TOKEN>`.
-3. Replace `<TOKEN>` with your token. Start a new conversation so the agent sees the Plugent tools.
+1. Add a remote MCP server (HTTP): name `plugent`, URL `https://app.plugent.eu/mcp`.
+2. Sign in with your Plugent account.
+3. Start a new conversation so the agent sees the Plugent tools.
 
-If the client supports OAuth for remote MCP servers, you can give just the URL (no header) and sign in with your Plugent account.
+Prefer a token? Create one in the Plugent dashboard → “Agents” → “Personal tokens” (`plg_pat_…`) and add the header `Authorization: Bearer <TOKEN>` to the server.
 
 To start, ask: “which accounts do I have connected in Plugent?”.
