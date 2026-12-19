@@ -47,3 +47,18 @@ komendy powyżej, potem `/mcp` → `plugent` → logowanie kontem Plugent.
 Plugent stores what it needs to call the connected services on your behalf (encrypted
 tokens and access keys) and a log of tool calls you can review in the dashboard. Privacy policy:
 https://plugent.eu/en/privacy
+
+## Report a bug or request a connector / Zgłoś błąd lub pomysł
+
+Email [hello@plugent.eu](mailto:hello@plugent.eu) (Polish or English) or
+[open an issue](https://github.com/Tymcio/plugent-plugins/issues/new/choose). Issues are public:
+don't paste keys, tokens or customer data. Report security problems by email only.
+
+Napisz na hello@plugent.eu albo
+[dodaj zgłoszenie](https://github.com/Tymcio/plugent-plugins/issues/new/choose). Zgłoszenia są
+publiczne: nie wklejaj kluczy, tokenów ani danych klientów. Luki w zabezpieczeniach zgłaszaj tylko mailem.
+
+## License
+
+The plugin and the guides in this repository are under the [MIT License](LICENSE). It does not cover
+the Plugent service itself or the Plugent name and logo.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Wolę napisać maila / I'd rather send an email"
+    url: https://plugent.eu/jak-podlaczyc#pomoc
+    about: "hello@plugent.eu, po polsku lub po angielsku. Tu piszesz też o koncie i płatnościach. / Polish or English. Use this for account and billing questions too."
+  - name: "Luka w zabezpieczeniach / Security problem"
+    url: https://plugent.eu/bezpieczenstwo
+    about: "Nie zgłaszaj jej publicznie, napisz do nas. / Please don't report it in public, email us."

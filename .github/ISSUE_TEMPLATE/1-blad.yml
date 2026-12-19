@@ -1,0 +1,54 @@
+name: "Błąd / Bug"
+description: "Coś nie działa albo działa inaczej, niż powinno. / Something doesn't work as it should."
+title: "[Błąd] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **To zgłoszenie zobaczy każdy.** Nie wklejaj kluczy, tokenów, haseł, adresów e-mail ani danych klientów i zamówień. Zamaż je też na zrzutach ekranu.
+
+        **Anyone can read this report.** Don't paste keys, tokens, passwords, email addresses, or customer and order data. Blur them in screenshots too.
+  - type: textarea
+    id: what
+    attributes:
+      label: "Co się stało? / What happened?"
+      description: "Napisz też, co miało się stać. / Tell us what should have happened, too."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Jak to powtórzyć? / How can we repeat it?"
+      placeholder: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: input
+    id: service
+    attributes:
+      label: "Której usługi to dotyczy? / Which service is it about?"
+      placeholder: "Allegro, Google Analytics, KSeF…"
+  - type: input
+    id: agent
+    attributes:
+      label: "Jakiego agenta używasz? / Which agent do you use?"
+      placeholder: "Claude, ChatGPT, Claude Code, OpenBot…"
+  - type: input
+    id: when
+    attributes:
+      label: "Kiedy to się stało? / When did it happen?"
+      description: "Data i przybliżona godzina pomogą nam znaleźć ten błąd u siebie. / The date and approximate time help us find it on our side."
+  - type: textarea
+    id: message
+    attributes:
+      label: "Treść błędu lub zrzut ekranu / Error message or screenshot"
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: "Przed wysłaniem / Before you send"
+      options:
+        - label: "W zgłoszeniu nie ma kluczy, haseł ani danych klientów. / There are no keys, passwords or customer data in this report."
+          required: true

@@ -10,7 +10,7 @@
   "homepage": "https://app.plugent.eu",
   "privacyPolicyUrl": "https://plugent.eu/en/privacy",
   "icon": ".claude-plugin/icon.png",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "mcp",
     "google-analytics",
