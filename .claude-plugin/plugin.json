@@ -1,8 +1,8 @@
 {
   "name": "plugent",
   "displayName": "Plugent",
-  "version": "0.3.0",
-  "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, LinkedIn, WooCommerce, WordPress, Allegro, Shopify, BaseLinker, Apilo, KSeF, GitHub, Notion, Microsoft 365, Google Calendar, Resend, AgentiSend and Home Assistant through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
+  "version": "0.4.0",
+  "description": "Google Analytics 4, Search Console, Google Ads, Merchant Center, Meta Ads, Umami, Facebook, Instagram, LinkedIn, X, WooCommerce, WordPress, Allegro, Shopify, PrestaShop, Erli, BaseLinker, Apilo, InPost, KSeF, GitHub, Notion, Microsoft 365, Google Calendar, Google Play, Resend, AgentiSend, Home Assistant and AfterMarket.pl through the Plugent MCP server (OAuth sign-in). Changes are off until you enable them.",
   "author": {
     "name": "Plugent",
     "url": "https://app.plugent.eu"
@@ -19,20 +19,30 @@
     "search-console",
     "google-ads",
     "merchant-center",
+    "meta-ads",
+    "umami",
+    "facebook",
+    "instagram",
     "linkedin",
+    "x",
     "woocommerce",
     "wordpress",
     "allegro",
     "shopify",
+    "prestashop",
+    "erli",
     "baselinker",
     "apilo",
+    "inpost",
     "ksef",
     "github",
     "notion",
     "microsoft-365",
     "google-calendar",
+    "google-play",
     "resend",
-    "home-assistant"
+    "home-assistant",
+    "domains"
   ],
   "mcpServers": {
     "plugent": {
